@@ -1,7 +1,5 @@
 # Torres de Hanoi
 
-> *"Mi primer proyecto real en Ingeniería en Sistemas — hecho a base de horas de estudio, videos, pruebas y error, mucho antes de que existiera la IA."*
-
 Este repositorio guarda con cariño una versión especial de **Torres de Hanoi** escrita en **Java (Swing)** como parte de **IPC1 (Práctica 2)**. Más allá de la simplicidad o de los detalles propios de estar empezando, este proyecto representa el momento en que la programación dejó de ser solo teoría en un cuaderno y se convirtió en algo que podía ver, tocar y jugar en pantalla.
 
 ## ¿Por qué este proyecto tiene un valor sentimental?
