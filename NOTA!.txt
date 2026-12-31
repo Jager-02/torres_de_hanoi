@@ -1,0 +1,6 @@
+Para que el archivo pueda mostrar los botones se tiene que abrir desde la localización de
+orígen, ya que los botones utilizan imagenes que están almacenadas en la carpeta:
+
+Torres De Hanoi\src\Imagenes.
+
+Si se abre desde otra ubicación, la pantalla se va a mostrar en blanco.

@@ -1,0 +1,21 @@
+# Archivos compilados de Java
+*.class
+out/
+
+# Paquetes JAR (opcional: comenta esta línea si deseas incluir el .jar en el repo)
+*.jar
+
+# Configuración local de IntelliJ IDEA
+.idea/workspace.xml
+.idea/shelf/
+.idea/tasks.xml
+.idea/usage.statistics.xml
+.idea/dictionaries/
+.idea/dataSources/
+.idea/dataSources.local.xml
+.idea/httpRequests/
+
+# Logs y archivos temporales del sistema
+*.log
+.DS_Store
+Thumbs.db
